@@ -1,0 +1,16 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "eb8168u202321613.API", "eb8168u202321613.API\eb8168u202321613.API.csproj", "{BB8DB280-1861-41EF-B851-70B28843C81F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BB8DB280-1861-41EF-B851-70B28843C81F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BB8DB280-1861-41EF-B851-70B28843C81F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BB8DB280-1861-41EF-B851-70B28843C81F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BB8DB280-1861-41EF-B851-70B28843C81F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
