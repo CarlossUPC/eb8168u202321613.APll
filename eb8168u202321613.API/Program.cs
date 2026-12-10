@@ -1,5 +1,13 @@
 using Microsoft.EntityFrameworkCore;
 using Scalar.AspNetCore;
+
+using UrbanFood.API.Logistics.Domain.Repositories;
+using UrbanFood.API.Logistics.Infrastructure.Persistence.EFC.Repositories;
+
+using UrbanFood.API.Operations.Domain.Repositories;
+using UrbanFood.API.Operations.Infrastructure.Persistence.EFC.Repositories;
+using UrbanFood.API.Operations.Infrastructure.Persistence.EFC.Configuration.Seeders;
+
 using UrbanFood.API.Shared.Domain.Repositories;
 using UrbanFood.API.Shared.Infrastructure.Interfaces.ASP.Configuration;
 using UrbanFood.API.Shared.Infrastructure.Persistence.EFC.Configuration;
@@ -36,16 +44,52 @@ if (string.IsNullOrWhiteSpace(connectionString))
         "Database connection string is not configured.");
 }
 
+// Configure persistence and database seeding.
 builder.Services.AddDbContext<AppDbContext>(options =>
 {
     options.UseMySQL(connectionString);
+
     options.EnableDetailedErrors();
+
+    options.UseSeeding((context, _) =>
+    {
+        CustomerSeeder.Seed(context);
+    });
+
+    options.UseAsyncSeeding(
+        async (context, _, cancellationToken) =>
+        {
+            await CustomerSeeder.SeedAsync(
+                context,
+                cancellationToken);
+        });
 });
 
 // Shared Bounded Context Dependency Injection.
 builder.Services.AddScoped<IUnitOfWork, UnitOfWork>();
 
+// Logistics Bounded Context Dependency Injection.
+builder.Services.AddScoped<
+    IRiderRepository, RiderRepository>();
+
+// Operations Bounded Context Dependency Injection.
+builder.Services.AddScoped<
+    ICustomerRepository, CustomerRepository>();
+
+builder.Services.AddScoped<
+    IDeliveryRepository, DeliveryRepository>();
+
 var app = builder.Build();
+
+// Initialize the database and seed customers.
+await using (var scope =
+    app.Services.CreateAsyncScope())
+{
+    var context = scope.ServiceProvider
+        .GetRequiredService<AppDbContext>();
+
+    await context.Database.EnsureCreatedAsync();
+}
 
 // Configure exception handling middleware.
 app.UseExceptionHandler();

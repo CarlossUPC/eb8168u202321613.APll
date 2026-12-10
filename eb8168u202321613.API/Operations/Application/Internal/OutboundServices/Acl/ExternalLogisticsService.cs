@@ -1,6 +1,6 @@
 ﻿namespace UrbanFood.API.Operations.Application.Internal.OutboundServices.Acl;
 
-public class ExternalLogisticService
+public class ExternalLogisticsService
 {
     
 }

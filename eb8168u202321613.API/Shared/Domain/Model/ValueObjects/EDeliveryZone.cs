@@ -1,6 +1,23 @@
 ﻿namespace UrbanFood.API.Shared.Domain.Model.ValueObjects;
 
-public class EDeliveryZone
+/// <summary>
+/// Defines the supported delivery zones.
+/// </summary>
+/// <remarks>Author: u202321613.</remarks>
+public enum EDeliveryZone
 {
-    
+    /// <summary>Northern Lima.</summary>
+    LIMA_NORTE,
+
+    /// <summary>Southern Lima.</summary>
+    LIMA_SUR,
+
+    /// <summary>Eastern Lima.</summary>
+    LIMA_ESTE,
+
+    /// <summary>Western Lima.</summary>
+    LIMA_OESTE,
+
+    /// <summary>Callao.</summary>
+    CALLAO
 }

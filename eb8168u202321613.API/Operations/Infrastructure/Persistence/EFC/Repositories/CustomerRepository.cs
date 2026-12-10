@@ -1,6 +1,16 @@
-﻿namespace UrbanFood.API.Logistics.Infrastructure.Persistence.EFC.Repositories;
+﻿using UrbanFood.API.Operations.Domain.Model.Entities;
+using UrbanFood.API.Operations.Domain.Repositories;
+using UrbanFood.API.Shared.Infrastructure.Persistence.EFC.Configuration;
+using UrbanFood.API.Shared.Infrastructure.Persistence.EFC.Repositories;
 
-public class CustomerRepository
+namespace UrbanFood.API.Operations.Infrastructure.Persistence.EFC.Repositories;
+
+/// <summary>
+/// Implements persistence operations for customers.
+/// </summary>
+/// <param name="context">The application database context.</param>
+/// <remarks>Author: u202321613.</remarks>
+public class CustomerRepository(AppDbContext context)
+    : BaseRepository<Customer>(context), ICustomerRepository
 {
-    
 }
