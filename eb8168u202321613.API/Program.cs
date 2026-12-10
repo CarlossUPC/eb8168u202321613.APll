@@ -1,6 +1,9 @@
 using Microsoft.EntityFrameworkCore;
 using Scalar.AspNetCore;
 
+using UrbanFood.API.Logistics.Application.Internal.CommandServices;
+using UrbanFood.API.Logistics.Application.Internal.QueryServices;
+using UrbanFood.API.Logistics.Application.Services;
 using UrbanFood.API.Logistics.Domain.Repositories;
 using UrbanFood.API.Logistics.Infrastructure.Persistence.EFC.Repositories;
 
@@ -71,6 +74,12 @@ builder.Services.AddScoped<IUnitOfWork, UnitOfWork>();
 // Logistics Bounded Context Dependency Injection.
 builder.Services.AddScoped<
     IRiderRepository, RiderRepository>();
+
+builder.Services.AddScoped<
+    IRiderCommandService, RiderCommandService>();
+
+builder.Services.AddScoped<
+    IRiderQueryService, RiderQueryService>();
 
 // Operations Bounded Context Dependency Injection.
 builder.Services.AddScoped<
