@@ -3,7 +3,7 @@
 /// <summary>
 /// Represents the availability status of an external rider.
 /// </summary>
-/// <remarks>Author: u202321613.</remarks>
+/// <remarks>Author: Carlos Paredes u202321613.</remarks>
 public enum EExternalRiderStatus
 {
     /// <summary>The rider does not exist.</summary>

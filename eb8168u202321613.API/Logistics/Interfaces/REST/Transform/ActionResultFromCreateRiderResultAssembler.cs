@@ -8,7 +8,7 @@ namespace UrbanFood.API.Logistics.Interfaces.REST.Transform;
 /// <summary>
 /// Assembles HTTP responses from rider creation results.
 /// </summary>
-/// <remarks>Author: u202321613.</remarks>
+/// <remarks>Author: Carlos Paredes u202321613.</remarks>
 public static class ActionResultFromCreateRiderResultAssembler
 {
     /// <summary>

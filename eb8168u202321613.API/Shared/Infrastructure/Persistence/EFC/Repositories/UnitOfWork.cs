@@ -7,7 +7,7 @@ namespace UrbanFood.API.Shared.Infrastructure.Persistence.EFC.Repositories;
 /// Coordinates database persistence operations.
 /// </summary>
 /// <param name="context">The database context.</param>
-/// <remarks>Author: u202321613.</remarks>
+/// <remarks>Author: Carlos Paredes u202321613.</remarks>
 public class UnitOfWork(AppDbContext context)
     : IUnitOfWork
 {

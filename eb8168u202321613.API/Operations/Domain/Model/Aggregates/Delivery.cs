@@ -6,7 +6,7 @@ namespace UrbanFood.API.Operations.Domain.Model.Aggregates;
 /// <summary>
 /// Represents a delivery in the Operations bounded context.
 /// </summary>
-/// <remarks>Author: u202321613.</remarks>
+/// <remarks>Author: Carlos Paredes u202321613.</remarks>
 public class Delivery : AggregateRoot
 {
     /// <summary>

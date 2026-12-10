@@ -6,7 +6,7 @@ namespace UrbanFood.API.Operations.Domain.Repositories;
 /// <summary>
 /// Defines persistence operations for customers.
 /// </summary>
-/// <remarks>Author: u202321613.</remarks>
+/// <remarks>Author: Carlos Paredes u202321613.</remarks>
 public interface ICustomerRepository
     : IBaseRepository<Customer>
 {

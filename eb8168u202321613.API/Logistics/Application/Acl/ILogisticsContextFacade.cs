@@ -3,7 +3,7 @@
 /// <summary>
 /// Defines the public capabilities of the Logistics bounded context.
 /// </summary>
-/// <remarks>Author: u202321613.</remarks>
+/// <remarks>Author: Carlos Paredes u202321613.</remarks>
 public interface ILogisticsContextFacade
 {
     /// <summary>

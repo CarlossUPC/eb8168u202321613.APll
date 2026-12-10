@@ -5,7 +5,7 @@ namespace UrbanFood.API.Operations.Domain.Model.Entities;
 /// <summary>
 /// Represents a customer of the UrbanFood platform.
 /// </summary>
-/// <remarks>Author: u202321613.</remarks>
+/// <remarks>Author: Carlos Paredes u202321613.</remarks>
 public class Customer
 {
     /// <summary>

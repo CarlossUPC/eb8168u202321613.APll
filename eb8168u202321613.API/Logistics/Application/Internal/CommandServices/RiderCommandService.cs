@@ -17,7 +17,7 @@ namespace UrbanFood.API.Logistics.Application.Internal.CommandServices;
 /// </summary>
 /// <param name="riderRepository">The rider repository.</param>
 /// <param name="unitOfWork">The persistence coordinator.</param>
-/// <remarks>Author: u202321613.</remarks>
+/// <remarks>Author: Carlos Paredes u202321613.</remarks>
 public class RiderCommandService(
     IRiderRepository riderRepository,
     IUnitOfWork unitOfWork)

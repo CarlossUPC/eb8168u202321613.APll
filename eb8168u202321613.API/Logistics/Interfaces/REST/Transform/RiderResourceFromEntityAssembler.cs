@@ -6,7 +6,7 @@ namespace UrbanFood.API.Logistics.Interfaces.REST.Transform;
 /// <summary>
 /// Assembles a rider resource from a rider aggregate.
 /// </summary>
-/// <remarks>Author: u202321613.</remarks>
+/// <remarks>Author: Carlos Paredes u202321613.</remarks>
 public static class RiderResourceFromEntityAssembler
 {
     /// <summary>

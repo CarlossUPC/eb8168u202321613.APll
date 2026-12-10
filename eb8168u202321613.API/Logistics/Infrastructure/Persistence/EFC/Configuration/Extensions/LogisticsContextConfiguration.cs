@@ -7,7 +7,7 @@ namespace UrbanFood.API.Logistics.Infrastructure.Persistence.EFC.Configuration.E
 /// <summary>
 /// Provides the persistence configuration for Logistics.
 /// </summary>
-/// <remarks>Author: u202321613.</remarks>
+/// <remarks>Author: Carlos Paredes u202321613.</remarks>
 public static class LogisticsContextConfiguration
 {
     /// <summary>

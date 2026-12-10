@@ -11,7 +11,7 @@ namespace UrbanFood.API.Operations.Interfaces.REST;
 /// <param name="deliveryCommandService">
 /// The delivery command service.
 /// </param>
-/// <remarks>Author: u202321613.</remarks>
+/// <remarks>Author: Carlos Paredes u202321613.</remarks>
 [ApiController]
 [Route("api/v1/riders/{riderId:int}/deliveries")]
 public class RiderDeliveriesController(

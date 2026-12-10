@@ -8,7 +8,7 @@ namespace UrbanFood.API.Logistics.Application.Services;
 /// <summary>
 /// Defines command operations for riders.
 /// </summary>
-/// <remarks>Author: u202321613.</remarks>
+/// <remarks>Author: Carlos Paredes u202321613.</remarks>
 public interface IRiderCommandService
 {
     /// <summary>

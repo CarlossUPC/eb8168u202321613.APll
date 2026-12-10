@@ -3,7 +3,7 @@
 /// <summary>
 /// Defines the supported delivery states.
 /// </summary>
-/// <remarks>Author: u202321613.</remarks>
+/// <remarks>Author: Carlos Paredes u202321613.</remarks>
 public enum EDeliveryState
 {
     /// <summary>

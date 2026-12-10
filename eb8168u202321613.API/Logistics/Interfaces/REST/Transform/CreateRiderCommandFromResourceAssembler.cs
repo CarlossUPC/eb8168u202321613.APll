@@ -6,7 +6,7 @@ namespace UrbanFood.API.Logistics.Interfaces.REST.Transform;
 /// <summary>
 /// Assembles a rider creation command from a resource.
 /// </summary>
-/// <remarks>Author: u202321613.</remarks>
+/// <remarks>Author: Carlos Paredes u202321613.</remarks>
 public static class CreateRiderCommandFromResourceAssembler
 {
     /// <summary>

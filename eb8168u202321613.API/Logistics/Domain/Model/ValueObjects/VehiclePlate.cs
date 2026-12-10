@@ -5,7 +5,7 @@ namespace UrbanFood.API.Logistics.Domain.Model.ValueObjects;
 /// <summary>
 /// Represents a validated vehicle registration plate.
 /// </summary>
-/// <remarks>Author: u202321613.</remarks>
+/// <remarks>Author: Carlos Paredes u202321613.</remarks>
 public sealed record VehiclePlate
 {
     /// <summary>

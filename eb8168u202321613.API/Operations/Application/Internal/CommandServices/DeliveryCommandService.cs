@@ -27,7 +27,7 @@ namespace UrbanFood.API.Operations.Application.Internal.CommandServices;
 /// <param name="unitOfWork">
 /// The persistence coordinator.
 /// </param>
-/// <remarks>Author: u202321613.</remarks>
+/// <remarks>Author: Carlos Paredes u202321613.</remarks>
 public class DeliveryCommandService(
     IDeliveryRepository deliveryRepository,
     ICustomerRepository customerRepository,

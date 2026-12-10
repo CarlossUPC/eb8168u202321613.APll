@@ -9,7 +9,7 @@ namespace UrbanFood.API.Operations.Application.Internal.OutboundServices.Acl;
 /// <param name="logisticsContextFacade">
 /// The public Logistics context facade.
 /// </param>
-/// <remarks>Author: u202321613.</remarks>
+/// <remarks>Author: Carlos Paredes u202321613.</remarks>
 public class ExternalLogisticsService(
     ILogisticsContextFacade logisticsContextFacade)
     : IExternalLogisticsService

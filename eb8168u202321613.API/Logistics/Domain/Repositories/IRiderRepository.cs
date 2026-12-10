@@ -7,7 +7,7 @@ namespace UrbanFood.API.Logistics.Domain.Repositories;
 /// <summary>
 /// Defines persistence operations for riders.
 /// </summary>
-/// <remarks>Author: u202321613.</remarks>
+/// <remarks>Author: Carlos Paredes u202321613.</remarks>
 public interface IRiderRepository
     : IBaseRepository<Rider>
 {

@@ -4,7 +4,7 @@
 /// Defines common persistence operations for repositories.
 /// </summary>
 /// <typeparam name="TEntity">The entity type.</typeparam>
-/// <remarks>Author: u202321613.</remarks>
+/// <remarks>Author: Carlos Paredes u202321613.</remarks>
 public interface IBaseRepository<TEntity>
 {
     /// <summary>

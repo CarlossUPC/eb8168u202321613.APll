@@ -8,7 +8,7 @@ namespace UrbanFood.API.Logistics.Interfaces.Acl;
 /// Exposes Logistics capabilities to other bounded contexts.
 /// </summary>
 /// <param name="riderQueryService">The rider query service.</param>
-/// <remarks>Author: u202321613.</remarks>
+/// <remarks>Author: Carlos Paredes u202321613.</remarks>
 public class LogisticsContextFacade(
     IRiderQueryService riderQueryService)
     : ILogisticsContextFacade

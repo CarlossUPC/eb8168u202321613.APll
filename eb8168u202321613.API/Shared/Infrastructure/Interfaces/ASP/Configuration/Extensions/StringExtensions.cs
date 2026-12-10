@@ -5,7 +5,7 @@ namespace UrbanFood.API.Shared.Infrastructure.Interfaces.ASP.Configuration.Exten
 /// <summary>
 /// Provides string transformations for REST route naming.
 /// </summary>
-/// <remarks>Author: u202321613.</remarks>
+/// <remarks>Author: Carlos Paredes u202321613.</remarks>
 public static class StringExtensions
 {
     /// <summary>

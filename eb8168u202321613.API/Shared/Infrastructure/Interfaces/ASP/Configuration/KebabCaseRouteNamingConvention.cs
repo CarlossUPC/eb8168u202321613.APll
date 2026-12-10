@@ -6,7 +6,7 @@ namespace UrbanFood.API.Shared.Infrastructure.Interfaces.ASP.Configuration;
 /// <summary>
 /// Applies kebab case to controller names.
 /// </summary>
-/// <remarks>Author: u202321613.</remarks>
+/// <remarks>Author: Carlos Paredes u202321613.</remarks>
 public class KebabCaseRouteNamingConvention
     : IControllerModelConvention
 {

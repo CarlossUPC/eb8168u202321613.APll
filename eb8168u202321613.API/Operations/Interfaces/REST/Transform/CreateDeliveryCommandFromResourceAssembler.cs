@@ -6,7 +6,7 @@ namespace UrbanFood.API.Operations.Interfaces.REST.Transform;
 /// <summary>
 /// Assembles a delivery creation command from a REST resource.
 /// </summary>
-/// <remarks>Author: u202321613.</remarks>
+/// <remarks>Author: Carlos Paredes u202321613.</remarks>
 public static class CreateDeliveryCommandFromResourceAssembler
 {
     /// <summary>

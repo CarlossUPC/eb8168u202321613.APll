@@ -9,7 +9,7 @@ namespace UrbanFood.API.Logistics.Application.Internal.QueryServices;
 /// Handles rider retrieval queries.
 /// </summary>
 /// <param name="riderRepository">The rider repository.</param>
-/// <remarks>Author: u202321613.</remarks>
+/// <remarks>Author: Carlos Paredes u202321613.</remarks>
 public class RiderQueryService(
     IRiderRepository riderRepository)
     : IRiderQueryService

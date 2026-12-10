@@ -7,7 +7,7 @@ namespace UrbanFood.API.Operations.Infrastructure.Persistence.EFC.Configuration.
 /// <summary>
 /// Provides the persistence configuration for Operations.
 /// </summary>
-/// <remarks>Author: u202321613.</remarks>
+/// <remarks>Author: Carlos Paredes u202321613.</remarks>
 public static class OperationsContextConfiguration
 {
     /// <summary>

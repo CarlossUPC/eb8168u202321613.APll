@@ -3,7 +3,7 @@
 /// <summary>
 /// Defines the external Logistics capabilities required by Operations.
 /// </summary>
-/// <remarks>Author: u202321613.</remarks>
+/// <remarks>Author: Carlos Paredes u202321613.</remarks>
 public interface IExternalLogisticsService
 {
     /// <summary>

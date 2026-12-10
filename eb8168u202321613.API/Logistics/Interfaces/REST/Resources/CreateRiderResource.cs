@@ -5,7 +5,7 @@ namespace UrbanFood.API.Logistics.Interfaces.REST.Resources;
 /// <summary>
 /// Represents the data required to register a rider.
 /// </summary>
-/// <remarks>Author: u202321613.</remarks>
+/// <remarks>Author: Carlos Paredes u202321613.</remarks>
 public record CreateRiderResource
 {
     /// <summary>

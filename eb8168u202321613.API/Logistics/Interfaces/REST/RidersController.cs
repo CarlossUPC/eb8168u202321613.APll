@@ -15,7 +15,7 @@ namespace UrbanFood.API.Logistics.Interfaces.REST;
 /// <param name="riderQueryService">
 /// The rider query service.
 /// </param>
-/// <remarks>Author: u202321613.</remarks>
+/// <remarks>Author: Carlos Paredes u202321613.</remarks>
 [ApiController]
 [Route("api/v1/[controller]")]
 public class RidersController(

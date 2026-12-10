@@ -11,7 +11,7 @@ namespace UrbanFood.API.Operations.Infrastructure.Persistence.EFC.Repositories;
 /// Implements persistence operations for deliveries.
 /// </summary>
 /// <param name="context">The application database context.</param>
-/// <remarks>Author: u202321613.</remarks>
+/// <remarks>Author: Carlos Paredes u202321613.</remarks>
 public class DeliveryRepository(AppDbContext context)
     : BaseRepository<Delivery>(context), IDeliveryRepository
 {

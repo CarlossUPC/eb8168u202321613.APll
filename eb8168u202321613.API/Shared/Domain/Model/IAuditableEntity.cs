@@ -5,7 +5,7 @@ namespace UrbanFood.API.Shared.Domain.Model;
 /// <summary>
 /// Defines the audit properties required by UrbanFood.
 /// </summary>
-/// <remarks>Author: u202321613.</remarks>
+/// <remarks>Author: Carlos Paredes u202321613.</remarks>
 public interface IAuditableEntity : IEntityWithCreatedUpdatedDate
 {
     /// <summary>

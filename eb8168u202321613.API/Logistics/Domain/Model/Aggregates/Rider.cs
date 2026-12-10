@@ -7,7 +7,7 @@ namespace UrbanFood.API.Logistics.Domain.Model.Aggregates;
 /// <summary>
 /// Represents a rider in the Logistics bounded context.
 /// </summary>
-/// <remarks>Author: u202321613.</remarks>
+/// <remarks>Author: Carlos Paredes u202321613.</remarks>
 public class Rider : AggregateRoot
 {
     /// <summary>

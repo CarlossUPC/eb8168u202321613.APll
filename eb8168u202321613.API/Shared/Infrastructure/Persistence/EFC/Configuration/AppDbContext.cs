@@ -15,7 +15,7 @@ namespace UrbanFood.API.Shared.Infrastructure.Persistence.EFC.Configuration;
 /// Represents the UrbanFood database context.
 /// </summary>
 /// <param name="options">The database context options.</param>
-/// <remarks>Author: u202321613.</remarks>
+/// <remarks>Author: Carlos Paredes u202321613.</remarks>
 public class AppDbContext(
     DbContextOptions<AppDbContext> options)
     : DbContext(options)

@@ -5,7 +5,7 @@
 /// </summary>
 /// <typeparam name="TValue">The successful result type.</typeparam>
 /// <typeparam name="TError">The error information type.</typeparam>
-/// <remarks>Author: u202321613.</remarks>
+/// <remarks>Author: Carlos Paredes u202321613.</remarks>
 public abstract record Result<TValue, TError>
 {
     /// <summary>

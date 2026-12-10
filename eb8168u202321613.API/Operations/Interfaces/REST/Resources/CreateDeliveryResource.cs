@@ -5,7 +5,7 @@ namespace UrbanFood.API.Operations.Interfaces.REST.Resources;
 /// <summary>
 /// Represents the data required to register a delivery.
 /// </summary>
-/// <remarks>Author: u202321613.</remarks>
+/// <remarks>Author: Carlos Paredes u202321613.</remarks>
 public record CreateDeliveryResource
 {
     /// <summary>
