@@ -1,6 +1,22 @@
-﻿namespace UrbanFood.API.Logistics.Interfaces.REST.Resources;
+﻿using System.ComponentModel.DataAnnotations;
 
-public class CreateDeliveryResource
+namespace UrbanFood.API.Operations.Interfaces.REST.Resources;
+
+/// <summary>
+/// Represents the data required to register a delivery.
+/// </summary>
+/// <remarks>Author: u202321613.</remarks>
+public record CreateDeliveryResource
 {
-    
+    /// <summary>
+    /// Gets the requested customer identifier.
+    /// </summary>
+    [Range(1, int.MaxValue)]
+    public int CustomerId { get; init; }
+
+    /// <summary>
+    /// Gets the requested delivery state.
+    /// </summary>
+    [Required]
+    public string State { get; init; } = string.Empty;
 }

@@ -1,12 +1,18 @@
 using Microsoft.EntityFrameworkCore;
 using Scalar.AspNetCore;
 
+using UrbanFood.API.Logistics.Application.Acl;
 using UrbanFood.API.Logistics.Application.Internal.CommandServices;
 using UrbanFood.API.Logistics.Application.Internal.QueryServices;
 using UrbanFood.API.Logistics.Application.Services;
 using UrbanFood.API.Logistics.Domain.Repositories;
 using UrbanFood.API.Logistics.Infrastructure.Persistence.EFC.Repositories;
+using UrbanFood.API.Logistics.Interfaces.Acl;
 
+using UrbanFood.API.Operations.Application.Internal.CommandServices;
+using UrbanFood.API.Operations.Application.Internal.OutboundServices.Acl;
+using UrbanFood.API.Operations.Application.OutboundServices;
+using UrbanFood.API.Operations.Application.Services;
 using UrbanFood.API.Operations.Domain.Repositories;
 using UrbanFood.API.Operations.Infrastructure.Persistence.EFC.Repositories;
 using UrbanFood.API.Operations.Infrastructure.Persistence.EFC.Configuration.Seeders;
@@ -81,12 +87,21 @@ builder.Services.AddScoped<
 builder.Services.AddScoped<
     IRiderQueryService, RiderQueryService>();
 
+builder.Services.AddScoped<
+    ILogisticsContextFacade, LogisticsContextFacade>();
+
 // Operations Bounded Context Dependency Injection.
 builder.Services.AddScoped<
     ICustomerRepository, CustomerRepository>();
 
 builder.Services.AddScoped<
     IDeliveryRepository, DeliveryRepository>();
+
+builder.Services.AddScoped<
+    IExternalLogisticsService, ExternalLogisticsService>();
+
+builder.Services.AddScoped<
+    IDeliveryCommandService, DeliveryCommandService>();
 
 var app = builder.Build();
 
